@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# jeux d'entraînement/validation : inutiles pour le dashboard (le test est conservé)
+data/processed/train.csv
+data/processed/val.csv
