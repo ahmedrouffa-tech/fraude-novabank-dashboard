@@ -3,7 +3,7 @@ services:
     name: fraude-novabank-dashboard
     runtime: python
     plan: free
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install -r requirements.txt && python train_model.py
     startCommand: gunicorn app:server --workers 1 --timeout 120
     envVars:
       - key: PYTHON_VERSION
